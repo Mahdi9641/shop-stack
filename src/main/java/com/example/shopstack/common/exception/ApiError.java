@@ -1,0 +1,1 @@
+package com.example.shopstack.common.exception; public record ApiError(String code, String message, String traceId) {}

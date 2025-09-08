@@ -1,0 +1,1 @@
+package com.example.shopstack.order.domain; public enum OrderStatus { CREATED, PAID, CANCELLED }

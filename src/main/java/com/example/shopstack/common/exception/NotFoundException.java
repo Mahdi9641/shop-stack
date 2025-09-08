@@ -1,0 +1,1 @@
+package com.example.shopstack.common.exception; public class NotFoundException extends RuntimeException { public NotFoundException(String m){ super(m);} }

@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.btn { @apply px-3 py-2 rounded-xl shadow bg-brand-600 text-white hover:bg-brand-700 transition; }
+.btn-outline { @apply px-3 py-2 rounded-xl border border-brand-600 text-brand-700 hover:bg-brand-50 transition; }
+.card { @apply bg-white rounded-2xl shadow-card p-4; }
+.input { @apply border rounded-xl px-3 py-2 w-full focus:ring-2 focus:ring-brand-200 outline-none; }
+.label { @apply text-sm text-gray-700; }
+.link { @apply text-brand-700 hover:underline; }
+.badge { @apply inline-flex items-center gap-1 text-xs px-2 py-1 rounded-full bg-brand-50 text-brand-700; }
+.nav { @apply sticky top-0 z-10 bg-white/90 backdrop-blur shadow-card rounded-b-2xl; }
+.grid-cards { @apply grid sm:grid-cols-2 lg:grid-cols-3 gap-4; }
